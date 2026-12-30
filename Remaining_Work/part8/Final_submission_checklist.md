@@ -1,26 +1,16 @@
-# Final submission checklist
+# Global Superstore submission checklist
 
-## Files now prepared
+| Requested item | Included material | Remaining action |
+| --- | --- | --- |
+| Repository | Notebook, streaming and quality scripts, local SQL, BigQuery draft, dictionary and evidence index | Supply any original captures required by the brief. Confirm the scope of the approved BigQuery substitution. |
+| HDFS listing | [Saved HDFS listing](../part2/hdfs_listing.txt) | Ready to attach. |
+| Captioned screenshot file | [Parts 1–8 screenshot record](../../submission/Screenshot_Record_Parts1-8.pdf), 31 Part 1 copies and 14 later captures of saved outputs | Add original full-screen evidence for the missing rubric steps, including live demonstrations. |
+| Power BI | [Superstore.pbix](../../submission/Superstore.pbix), two report pages, eight charts and imported data | Additional prescribed sources, visuals and live refresh evidence remain open. |
+| Field visit | Conditional item | Attach your actual notes if you used a visit. |
+| Report | [54-page report with evidence](../../submission/Huma_Data_Project.pdf) and [part findings](../../submission/Parts_2-8_Findings.md) | Complete the required personal chapters and instructor reviews. |
+| Architecture | Digital workflow in the repository README | Provide the dated hand drawing. |
+| Poster | [Printable poster](Project_Poster_Working.pdf) | Bring a printed copy. |
 
-- [x] Part 1 notebook, source CSV and review-copy screenshots
-- [x] Part 2 local analysis, SQL, joins, UDF comparison, charts and HDFS size comparison
-- [x] Part 3 normalized local SQLite ETL with rerun and update checks
-- [x] Part 4 Spark pipeline, cross-validation, model files, test predictions and Python baseline comparison
-- [x] Part 5 20-file HDFS streaming runs, append and update modes, Parquet, checkpoint restart and model enrichment
-- [x] Part 6 Spark quality rules, seeded injected errors, group comparisons and privacy plan
-- [x] Part 7 CSV, Excel and JSON inputs, local interactive dashboard, DAX and Power Query starter files
-- [x] Part 8 working report, poster and presentation
+## Evidence still to collect
 
-## Still required by the course brief
-
-- [ ] Instructor stage reviews and signed change requests in sequence
-- [ ] Live BigQuery sandbox project, datasets, loads, job IDs and taxi queries
-- [ ] Power BI Desktop report with required sources, visuals, DAX, views and saved PBIX
-- [ ] MySQL import demonstration and live Google Sheet refresh
-- [ ] API based public comment collection and dated snapshots
-- [ ] Original full-screen screenshots with account, clock and part code for every step
-- [ ] Handwritten logbook pages, calculations, diagrams and the six Part 2 window calculations
-- [ ] Student voiced screen recordings, live challenges, and final viva
-- [ ] Rewritten one-page chapter at each stage, in the student's own words, with instructor feedback
-
-Do not mark these items complete based on scripts or prepared files. They need the required live evidence.
+Use the [part-by-part status](../Submission_Status_by_Part.md) for the technical demonstrations, and [Part 1 evidence index](../../Part1_Review_Package/Evidence_Index.md) for gaps in early steps. Some original captures, stage reviews and timed or live activities require the student and instructor. The later browser screenshots document saved outputs at review time.

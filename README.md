@@ -2,7 +2,7 @@
 
 Zil-e-Huma Afzal · Registration 235302079 · BS Data Science, Semester 7, Group A · Institute of Management Sciences
 
-[Open the combined report, Part 1 screenshots and poster (40-page PDF)](submission/Huma_Data_Project.pdf)
+[Open the combined report, Part 1 screenshots and poster (54-page PDF)](submission/Huma_Data_Project.pdf)
 
 ## Results
 
@@ -38,3 +38,6 @@ flowchart LR
 
 The screenshot index identifies the Part 1 images as copies supplied through chat. Original full-screen evidence for all stages remains unverified. The BigQuery file contains proposed queries and has no recorded cloud execution. The dashboard folder contains an HTML dashboard and materials for Power BI. The [Power BI Desktop report](submission/Superstore.pbix) contains eight charts across the Sales and profitability and Orders and returns pages. It includes the imported CSV data. For refresh on another computer, point the source to Remaining_Work/part7/bi_sales.csv. The architecture diagram above documents the software workflow digitally. The [part-by-part record](Remaining_Work/Submission_Status_by_Part.md) describes the remaining demonstrations and course evidence.
 
+
+
+[Parts 2–8 findings](submission/Parts_2-8_Findings.md) · [Captioned screenshot record for Parts 1–8](submission/Screenshot_Record_Parts1-8.pdf) · [Current submission checklist](Remaining_Work/part8/Final_submission_checklist.md)
