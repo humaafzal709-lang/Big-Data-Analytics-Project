@@ -1,0 +1,17 @@
+[
+  {
+    "Category": "Office Supplies",
+    "rows": 6216,
+    "mae": 135.21440543735943
+  },
+  {
+    "Category": "Technology",
+    "rows": 2098,
+    "mae": 314.79026691116457
+  },
+  {
+    "Category": "Furniture",
+    "rows": 1998,
+    "mae": 268.0995267632533
+  }
+]

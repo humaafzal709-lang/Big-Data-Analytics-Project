@@ -1,0 +1,501 @@
+Order ID,Country,Category,Profit,simulated_rating,simulated_comment,clean_comment,sentiment_rule,source
+ID-2013-35584,Indonesia,Office Supplies,-4.5114,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2013-145730,United States,Furniture,-127.5792,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2011-81595,Australia,Office Supplies,3.54,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-5836794,Germany,Office Supplies,5.79,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-77857,Australia,Office Supplies,9.162,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+PL-2014-2040,Poland,Technology,26.58,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-4786711,Germany,Furniture,-832.665,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2013-105284,United States,Office Supplies,1.6008,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-3977309,Austria,Technology,793.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IR-2014-7480,Iran,Office Supplies,24.45,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-57410,Malaysia,Office Supplies,7.11,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-77941,Bangladesh,Technology,495.75,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+NI-2014-1420,Nigeria,Technology,-258.678,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2013-134859,Mexico,Furniture,6.916,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2011-169537,Colombia,Technology,1.68,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+SF-2013-7250,South Africa,Office Supplies,84.12,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2013-123806,Argentina,Office Supplies,-11.644,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2011-2945927,Italy,Office Supplies,15.03,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-121720,United States,Furniture,7.3008,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MA-2011-3960,Madagascar,Office Supplies,9.18,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2011-166863,United States,Office Supplies,4.0768,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+PL-2013-5330,Poland,Technology,18.09,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-132885,Bolivia,Office Supplies,2.7,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-50368,China,Office Supplies,27.09,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-163398,United States,Office Supplies,-3.6003,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2012-2268382,Germany,Technology,64.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-51509,Australia,Office Supplies,-8.676,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2011-1084683,Germany,Furniture,7.56,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2012-2361211,Italy,Office Supplies,-6.192,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2014-154116,United States,Office Supplies,16.296,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-1633219,France,Technology,16.62,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-2578018,Spain,Office Supplies,2.64,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-109253,United States,Furniture,28.4364,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-134509,Dominican Republic,Office Supplies,2.448,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-71081,Australia,Technology,-156.258,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2012-150910,Brazil,Office Supplies,20.16,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-70507,Australia,Technology,-0.162,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2014-121559,United States,Technology,14.7593,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-2999171,France,Office Supplies,24.12,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2011-157021,United States,Office Supplies,14.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-122567,Mexico,Office Supplies,12.6,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2011-3202706,Italy,Technology,-69.336,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2011-77549,Pakistan,Furniture,19.062,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2011-126648,Brazil,Office Supplies,56.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2012-142699,Jamaica,Office Supplies,3.0,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ML-2014-6290,Mali,Furniture,156.45,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-73972,Australia,Office Supplies,69.3,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-4306010,United Kingdom,Office Supplies,37.17,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2013-100251,Cuba,Office Supplies,8.04,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-61869,Australia,Office Supplies,213.888,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-159016,United States,Technology,363.9048,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-5514154,Italy,Office Supplies,5.88,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-85529,New Zealand,Technology,-79.56,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IT-2011-4045107,Ireland,Office Supplies,-59.28,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2014-166324,United States,Office Supplies,-6.38,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ID-2014-42388,Australia,Furniture,-9.93,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2011-4443251,Germany,Office Supplies,12.33,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-137302,United States,Technology,38.997,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-49549,Philippines,Furniture,5.175,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-141040,United States,Office Supplies,10.764,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-73342,India,Furniture,14.31,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2012-101791,Dominican Republic,Technology,209.124,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+AO-2013-2100,Angola,Furniture,34.98,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-5298968,Spain,Technology,7.62,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+NI-2013-9450,Nigeria,Office Supplies,-11.865,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-63850,Vietnam,Furniture,1.4634,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2012-18350,Indonesia,Technology,-16.0272,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2013-100251,Cuba,Furniture,164.94,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-134747,United States,Technology,35.2872,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-2979530,Italy,Office Supplies,161.46,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-5266365,France,Office Supplies,10.5,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MO-2014-2280,Morocco,Office Supplies,70.92,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-155292,United States,Furniture,9.1638,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2011-58040,Indonesia,Office Supplies,-33.2424,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IT-2012-2290234,France,Technology,-49.29,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2013-134803,United States,Office Supplies,84.0512,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2013-153654,Mexico,Furniture,332.288,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2011-159135,El Salvador,Office Supplies,7.2,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IR-2012-3990,Iran,Office Supplies,39.48,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2011-5027623,Italy,Office Supplies,23.76,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-166653,United States,Office Supplies,19.99,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+RO-2014-3480,Romania,Office Supplies,25.68,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2011-106054,United States,Office Supplies,5.2398,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+RS-2014-1900,Russia,Office Supplies,2.85,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2011-108560,Mexico,Office Supplies,4.24,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2011-4106405,Germany,Office Supplies,123.606,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+PL-2013-2990,Poland,Office Supplies,182.82,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-76737,China,Furniture,341.16,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MR-2014-9020,Mauritania,Office Supplies,6.72,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2011-5496179,France,Furniture,35.64,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2011-3581861,Italy,Office Supplies,-99.456,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IR-2013-6870,Iran,Furniture,64.65,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2011-129147,United States,Office Supplies,-13.4694,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2014-136868,United States,Technology,115.1856,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+TU-2014-3660,Turkey,Office Supplies,-5.496,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-18392,Myanmar (Burma),Office Supplies,3.5148,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+UP-2011-6930,Ukraine,Office Supplies,0.51,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+SY-2014-9320,Syria,Technology,80.1,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2013-2594219,Germany,Office Supplies,7.83,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CG-2014-1070,Democratic Republic of the Congo,Office Supplies,6.81,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+NI-2014-2600,Nigeria,Furniture,-546.732,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ID-2014-31160,Australia,Office Supplies,277.74,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+QA-2014-6810,Qatar,Office Supplies,16.86,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-130211,United States,Office Supplies,23.3163,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-1790498,Germany,Office Supplies,0.96,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2012-151050,Brazil,Office Supplies,-28.756,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2014-109064,Cuba,Technology,19.92,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IR-2013-7670,Iran,Office Supplies,8.04,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2011-159926,United States,Technology,-107.9928,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+TU-2011-5090,Turkey,Office Supplies,-6.108,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-15501,Indonesia,Technology,22.9557,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-125633,Mexico,Furniture,56.676,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+UG-2014-4850,Uganda,Technology,-26.787,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2013-1299121,France,Furniture,144.816,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2013-24643,Indonesia,Office Supplies,-43.9845,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2011-125542,United States,Office Supplies,117.6147,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-9160,Canada,Office Supplies,59.1,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+TI-2011-1290,Tajikistan,Office Supplies,-3.846,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2014-122707,United States,Office Supplies,9.5448,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2011-23712,India,Office Supplies,11.61,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2011-73734,India,Office Supplies,3.3,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-3078948,France,Technology,115.608,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-27478,China,Furniture,40.56,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+EG-2014-9260,Egypt,Furniture,24.87,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2011-5244045,Germany,Office Supplies,38.07,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-4769211,Germany,Furniture,29.574,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+NI-2011-8040,Nigeria,Office Supplies,-56.376,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2013-5734148,France,Technology,2.34,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2011-150532,United States,Office Supplies,6.291,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-51474,Australia,Technology,68.508,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2012-154179,Brazil,Technology,88.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-1620,Canada,Office Supplies,24.84,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+UZ-2014-5310,Uzbekistan,Office Supplies,27.84,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IR-2012-1100,Iran,Office Supplies,63.36,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-4032097,France,Office Supplies,3.96,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-169887,United States,Furniture,30.582,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+TU-2012-5900,Turkey,Office Supplies,-6.858,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ID-2014-71403,Indonesia,Furniture,-4.4829,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ID-2014-39525,Philippines,Furniture,31.68,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-46084,Indonesia,Technology,203.1354,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2011-49276,China,Office Supplies,31.44,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-101063,Argentina,Office Supplies,-33.9,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-2544561,Germany,Office Supplies,59.37,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2011-78648,Australia,Office Supplies,-0.351,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-1274177,United Kingdom,Technology,19.68,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2013-43025,Australia,Office Supplies,-14.352,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2012-69044,China,Furniture,325.14,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+TU-2013-7860,Turkey,Office Supplies,-11.58,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2013-4034655,France,Office Supplies,21.6,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-20205,Pakistan,Office Supplies,-5.43,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ID-2012-48100,Indonesia,Office Supplies,-8.1654,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2012-159499,United States,Office Supplies,28.4928,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-2926191,France,Office Supplies,0.0,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-71319,China,Technology,64.44,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+EG-2014-3310,Egypt,Technology,40.05,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-138394,Guatemala,Technology,175.56,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-2314672,Germany,Office Supplies,-7.05,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+AG-2013-9570,Algeria,Office Supplies,11.82,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-144519,United States,Technology,42.495,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-4995013,Spain,Office Supplies,50.22,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2011-62506,China,Technology,1183.95,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2013-101602,Venezuela,Furniture,-55.608,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2014-147095,Chile,Technology,32.64,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2012-143987,Brazil,Furniture,63.28,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2013-76709,Australia,Office Supplies,-32.37,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2012-159534,United States,Office Supplies,353.5792,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+TU-2013-1630,Turkey,Office Supplies,-5.388,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+SF-2013-4880,South Africa,Office Supplies,5.64,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+RS-2011-1760,Russia,Office Supplies,80.4,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2013-108504,United States,Technology,126.0558,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-1311038,United Kingdom,Office Supplies,13.2,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2011-2600640,Germany,Office Supplies,-122.13,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2011-2933675,Finland,Office Supplies,91.44,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-3711605,Italy,Office Supplies,38.85,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-4117792,France,Office Supplies,36.12,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-1715609,France,Technology,70.902,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2011-44145,Indonesia,Office Supplies,371.4021,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-1237764,France,Technology,-74.793,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-3626252,France,Office Supplies,253.998,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-26253,Australia,Office Supplies,32.586,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2013-4100054,Sweden,Technology,-17.55,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2013-104311,Venezuela,Office Supplies,-2.304,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2012-125976,United States,Office Supplies,69.705,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2014-2355834,Italy,Technology,-41.022,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+TU-2014-8880,Turkey,Office Supplies,-1.866,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2013-84052,New Zealand,Technology,7.11,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2014-3944375,Sweden,Technology,-7.32,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2014-113894,Brazil,Office Supplies,9.76,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2013-100713,Panama,Office Supplies,-0.348,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2014-131457,Brazil,Office Supplies,6.2,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+UP-2012-1620,Ukraine,Technology,41.46,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+NI-2012-6350,Nigeria,Office Supplies,-119.34,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-84234,Australia,Office Supplies,20.88,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+LY-2013-2490,Libya,Office Supplies,17.22,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-161655,United States,Office Supplies,149.76,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-154284,United States,Office Supplies,14.2272,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-101154,United States,Office Supplies,8.8784,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-4558645,Germany,Technology,300.78,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-128692,Guatemala,Furniture,73.7,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+NI-2014-7020,Nigeria,Furniture,-27.756,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2014-164168,United States,Technology,8.499,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-121251,United States,Technology,33.5888,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+TU-2013-9780,Turkey,Office Supplies,-28.062,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2014-151981,United States,Office Supplies,68.364,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-3471401,France,Technology,-49.332,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+TU-2013-7830,Turkey,Furniture,-9.534,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2013-1198254,United Kingdom,Furniture,-41.22,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2012-160332,Honduras,Office Supplies,-16.5,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2014-110576,United States,Furniture,75.5424,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2013-141691,Mexico,Office Supplies,6.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2012-116288,Mexico,Furniture,-66.204,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IT-2014-1985106,France,Furniture,-276.012,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2014-111941,Guatemala,Furniture,38.948,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-150784,Mexico,Office Supplies,16.96,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ET-2013-7070,Ethiopia,Office Supplies,22.71,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2011-74539,Indonesia,Technology,91.7172,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+SF-2011-6020,South Africa,Office Supplies,4.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2013-3779238,Sweden,Office Supplies,-0.6,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2013-117296,Guatemala,Technology,96.16428,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-4494295,France,Technology,-37.2075,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-79383,Australia,Furniture,29.601,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-153843,United States,Office Supplies,15.44,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IZ-2013-230,Iraq,Office Supplies,12.12,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-70262,Australia,Office Supplies,2.364,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-113236,Brazil,Office Supplies,51.72,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-2740,Canada,Office Supplies,20.58,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-22298,China,Technology,84.96,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-123092,United States,Office Supplies,-73.577,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ZA-2012-4180,Zambia,Office Supplies,11.82,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2011-120145,United States,Office Supplies,29.4492,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-110870,United States,Technology,128.9742,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2012-37313,Australia,Office Supplies,2.37,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-152135,United States,Technology,-81.664,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ZA-2012-4450,Zambia,Office Supplies,26.64,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2013-77248,Vietnam,Furniture,14.1006,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-168550,Mexico,Technology,69.7374,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2013-168802,Brazil,Office Supplies,2.1,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-123981,Haiti,Technology,-234.57,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2014-136154,Mexico,Technology,110.4,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2013-115868,Honduras,Office Supplies,1.008,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2012-128566,Guatemala,Office Supplies,0.64,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2013-128671,Brazil,Furniture,40.3,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-84269,Australia,Furniture,-689.256,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-1734818,France,Technology,39.66,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+TU-2013-3310,Turkey,Technology,-47.832,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2013-106915,United States,Office Supplies,4.2408,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2012-119312,United States,Office Supplies,75.6952,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2012-4835449,Switzerland,Office Supplies,68.4,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-169971,Brazil,Technology,24.62032,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-109071,El Salvador,Technology,356.61344,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-130036,United States,Office Supplies,3.96,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-131954,United States,Technology,86.3856,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-4667673,United Kingdom,Office Supplies,1.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MZ-2014-1140,Mozambique,Furniture,205.08,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+EG-2011-5280,Egypt,Furniture,177.66,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-109477,Brazil,Furniture,5.84,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+EG-2012-3510,Egypt,Technology,10.35,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2011-163083,El Salvador,Furniture,14.58,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-5419499,United Kingdom,Office Supplies,1.425,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2013-18903,Australia,Office Supplies,-1.026,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+AU-2012-1790,Austria,Furniture,0.0,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+EG-2014-7680,Egypt,Office Supplies,1.17,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+UZ-2014-9680,Uzbekistan,Office Supplies,4.29,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-164994,Cuba,Furniture,29.12,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2013-122945,Nicaragua,Office Supplies,37.86,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-144680,United States,Office Supplies,-90.774,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+LH-2014-8460,Lithuania,Office Supplies,-103.158,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ID-2014-10356,Philippines,Technology,-25.1055,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2013-20618,Australia,Furniture,75.933,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2011-148495,Brazil,Technology,188.78508,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-21479,Myanmar (Burma),Office Supplies,6.7374,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+AO-2012-2480,Angola,Office Supplies,24.33,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-154823,United States,Office Supplies,-8.9796,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IZ-2011-770,Iraq,Office Supplies,2.97,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2013-55401,Philippines,Technology,-286.68,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2014-135937,United States,Furniture,16.3172,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2013-164119,Honduras,Office Supplies,-85.764,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+RS-2014-1250,Russia,Furniture,291.6,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-1359331,Belgium,Office Supplies,2.52,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2011-1653919,Germany,Office Supplies,1.452,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IZ-2013-4830,Iraq,Office Supplies,4.62,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+TU-2013-2180,Turkey,Office Supplies,-1.764,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-5822421,Spain,Office Supplies,8.4,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-127621,United States,Office Supplies,9.744,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2013-23299,Myanmar (Burma),Office Supplies,29.904,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2011-143168,Guatemala,Technology,70.72496,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IV-2011-1910,Cote d'Ivoire,Office Supplies,11.88,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MO-2013-4900,Morocco,Office Supplies,2.16,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-1434123,Germany,Furniture,4.32,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2013-163580,Guatemala,Office Supplies,10.36,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-42521,Japan,Office Supplies,-486.465,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2013-71585,Australia,Office Supplies,83.322,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-59867,India,Office Supplies,12.0,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2011-124856,United States,Office Supplies,8.694,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+NI-2012-6350,Nigeria,Office Supplies,-13.872,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-12911,Australia,Technology,127.476,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-3229614,France,Office Supplies,0.54,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-150420,United States,Technology,362.835,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-121293,United States,Office Supplies,4.2471,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-134782,United States,Office Supplies,51.6558,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-133046,Mexico,Office Supplies,39.04,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-107524,Dominican Republic,Technology,-19.392,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2013-117541,United States,Furniture,6.5736,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2013-137953,Brazil,Furniture,44.16,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-3098892,France,Office Supplies,48.9,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-42808,India,Office Supplies,24.48,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+KZ-2012-4240,Kazakhstan,Office Supplies,-10.602,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2012-154403,Mexico,Office Supplies,0.88,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-1383281,Germany,Office Supplies,-6.75,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2013-37159,China,Office Supplies,56.7,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-110597,Mexico,Furniture,-17.664,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2013-16712,Indonesia,Office Supplies,-17.6895,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2011-3192576,Germany,Office Supplies,7.92,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-33232,Australia,Furniture,5.103,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2012-150560,Colombia,Furniture,189.42,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-1162185,France,Technology,-24.054,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-58957,India,Furniture,26.1,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2012-2498718,Germany,Furniture,-44.64,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IT-2013-5930911,France,Office Supplies,282.516,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-111038,United States,Furniture,267.6672,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-119172,Honduras,Furniture,-24.472,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-3046961,United Kingdom,Office Supplies,88.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-11098,Australia,Furniture,15.108,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-33498,South Korea,Office Supplies,-29.07,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-2200615,Germany,Office Supplies,113.4,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-101000,United States,Office Supplies,144.3546,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IS-2013-6570,Israel,Office Supplies,5.04,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2012-25371,Japan,Technology,109.98,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-140501,Dominican Republic,Office Supplies,0.216,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-140130,United States,Office Supplies,3.4692,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IR-2011-9650,Iran,Technology,40.05,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-144617,Guatemala,Office Supplies,1.12,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-111703,United States,Office Supplies,5.6376,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CM-2014-9230,Cameroon,Office Supplies,1.92,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+UP-2013-3560,Ukraine,Office Supplies,14.25,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-4435694,Italy,Technology,86.25,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-81021,Australia,Technology,305.28,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2013-1574228,France,Technology,-21.5685,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2014-165358,United States,Furniture,-14.196,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2014-121818,United States,Office Supplies,1.7955,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-5249912,United Kingdom,Office Supplies,0.84,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+AG-2014-6650,Algeria,Office Supplies,39.39,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-24762,Australia,Technology,20.148,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2011-5008680,United Kingdom,Office Supplies,1.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-138618,Honduras,Technology,-22.032,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2014-138289,United States,Office Supplies,25.2315,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-162670,United States,Office Supplies,20.6816,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-72481,Australia,Office Supplies,6.048,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2011-81357,New Zealand,Office Supplies,-11.964,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2011-72502,China,Office Supplies,51.57,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+NI-2011-3310,Nigeria,Office Supplies,-22.608,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2013-113236,United States,Technology,11.98,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-5731775,United Kingdom,Office Supplies,26.1,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-3825405,United Kingdom,Furniture,15.792,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-52902,Vietnam,Office Supplies,6.5892,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-14514,Malaysia,Technology,14.88,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2011-146969,United States,Office Supplies,3.1104,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-3603495,France,Office Supplies,41.76,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-123470,Mexico,Office Supplies,5.4,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+SU-2013-1940,Sudan,Technology,7.38,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-3937023,France,Office Supplies,15.9,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-137918,United States,Office Supplies,28.217,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2013-57004,Pakistan,Furniture,-115.572,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IT-2014-2028606,Germany,Office Supplies,-0.822,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IT-2012-4058325,Spain,Technology,-11.16,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2013-4750548,France,Office Supplies,2.64,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-109071,El Salvador,Office Supplies,21.32,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2012-125808,Mexico,Office Supplies,5.96,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2012-150028,Brazil,Office Supplies,16.9,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-104864,United States,Office Supplies,48.632,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2012-47456,Indonesia,Office Supplies,-7.9428,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+KZ-2014-7670,Kazakhstan,Office Supplies,-5.559,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2013-62205,India,Technology,58.14,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-21542,Pakistan,Office Supplies,-10.035,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+NI-2014-2310,Nigeria,Office Supplies,-18.306,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2011-3431770,Germany,Technology,26.52,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-126179,United States,Furniture,5.5177,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IR-2013-5890,Iran,Office Supplies,9.0,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+RS-2014-640,Russia,Office Supplies,2.1,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2011-153745,Mexico,Furniture,-0.036,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-12911,Australia,Office Supplies,3.852,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-164861,Mexico,Office Supplies,13.76,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+RS-2013-9710,Russia,Office Supplies,3.18,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-20177,China,Office Supplies,46.32,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-104486,Dominican Republic,Technology,-7.172,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-42395,China,Office Supplies,6.3,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-119480,Panama,Technology,1.936,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-162621,United States,Office Supplies,-14.688,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-15263,China,Office Supplies,21.24,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-16852,India,Technology,73.32,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2011-3203475,Netherlands,Technology,-40.68,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2013-159590,Honduras,Office Supplies,-17.136,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2011-112200,United States,Office Supplies,-16.467,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2013-118696,Panama,Office Supplies,-0.248,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-5922411,United Kingdom,Office Supplies,28.5,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ZI-2014-5220,Zimbabwe,Furniture,-181.458,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+US-2012-129007,United States,Office Supplies,100.656,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-3179581,Spain,Office Supplies,0.0,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IZ-2013-4540,Iraq,Office Supplies,0.99,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-158547,United States,Office Supplies,9.294,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2012-103268,Brazil,Furniture,71.82,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+KE-2013-2790,Kenya,Technology,13.26,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2011-4711868,Germany,Office Supplies,2.904,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-124919,United States,Office Supplies,48.5392,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-25903,Malaysia,Office Supplies,12.6,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2011-149958,United States,Office Supplies,47.8152,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2014-4809306,Sweden,Office Supplies,-1.08,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2011-1846006,France,Office Supplies,-22.974,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2011-131926,United States,Office Supplies,496.0725,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IR-2012-6560,Iran,Technology,2.64,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2012-159345,Mexico,Furniture,30.32,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-53406,China,Office Supplies,10.86,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-61792,Australia,Office Supplies,1164.267,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-2567540,Italy,Office Supplies,9.72,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-111094,United States,Office Supplies,59.0112,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+TU-2012-6430,Turkey,Office Supplies,-1.08,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2013-84479,New Zealand,Technology,174.42,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-11553,Australia,Office Supplies,12.249,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2011-108875,Brazil,Technology,59.36,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+EG-2012-1730,Egypt,Technology,14.22,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-4934238,Germany,Office Supplies,78.48,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-109001,United States,Office Supplies,-1.7892,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2012-78403,China,Office Supplies,15.75,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2013-124163,United States,Furniture,50.49,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CG-2014-6570,Democratic Republic of the Congo,Technology,132.0,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-154361,Mexico,Technology,50.08,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2012-121041,United States,Office Supplies,2.1476,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+NI-2014-2010,Nigeria,Office Supplies,-22.8,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+NG-2012-9240,Niger,Office Supplies,5.46,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-121104,Cuba,Office Supplies,10.32,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+GH-2014-1810,Ghana,Office Supplies,4.35,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-4229063,France,Furniture,44.64,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-112970,Venezuela,Furniture,-170.904,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2014-126144,United States,Technology,-57.1152,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2011-169019,United States,Office Supplies,-3701.8928,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ID-2012-53399,Singapore,Furniture,29.88,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MZ-2011-9210,Mozambique,Office Supplies,8.61,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2011-145317,United States,Furniture,15.294,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2011-37271,Thailand,Office Supplies,-3.0015,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-3406497,Germany,Office Supplies,0.96,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-5438886,France,Technology,41.346,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-101063,Argentina,Office Supplies,-32.928,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2013-4451091,Spain,Office Supplies,38.52,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-141957,El Salvador,Office Supplies,4.98,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-5334183,United Kingdom,Technology,92.43,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-4405513,France,Technology,28.698,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+SG-2012-1600,Senegal,Office Supplies,11.16,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-68204,Australia,Office Supplies,1.539,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-43095,China,Office Supplies,23.52,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-5891109,Spain,Office Supplies,77.7,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2012-5985650,United Kingdom,Technology,7.776,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-2505511,Sweden,Technology,-308.85,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+NI-2014-1950,Nigeria,Office Supplies,-26.58,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ID-2011-59237,Pakistan,Technology,-83.88,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IN-2014-57375,Australia,Technology,4.05,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2011-69835,India,Technology,458.04,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2013-4874491,France,Office Supplies,-9.876,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IT-2011-2803139,Ireland,Technology,-59.58,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+MX-2011-162999,Mexico,Office Supplies,0.0,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-1534120,Germany,Office Supplies,19.2,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2012-105753,Brazil,Furniture,-179.48,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2012-124800,United States,Technology,23.0965,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-5842530,United Kingdom,Furniture,127.134,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-131205,United States,Office Supplies,5.1968,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2012-14724,Japan,Office Supplies,1.95,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-2823477,France,Office Supplies,18.15,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2014-35038,Vietnam,Office Supplies,38.0808,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+RS-2014-7200,Russia,Office Supplies,2.61,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2014-101721,United States,Office Supplies,20.5764,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+SA-2011-1570,Saudi Arabia,Furniture,67.89,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-28325,Australia,Office Supplies,-147.12,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+IR-2012-8510,Iran,Technology,32.25,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2011-164224,United States,Office Supplies,5.7768,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2012-3613157,France,Furniture,23.868,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2012-48548,India,Office Supplies,6.6,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-3159008,France,Office Supplies,21.6,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2014-108294,United States,Office Supplies,15.525,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+TU-2013-3310,Turkey,Office Supplies,-56.568,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2012-1558843,Netherlands,Furniture,23.742,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-4387160,Italy,Furniture,93.12,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-130428,El Salvador,Furniture,44.32,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2013-40036,Indonesia,Office Supplies,-0.9642,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-4995013,Spain,Office Supplies,9.36,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IT-2013-4881464,Netherlands,Office Supplies,-55.125,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+CA-2014-135909,United States,Technology,39.8886,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ID-2012-61722,Philippines,Furniture,-167.445,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ES-2014-2783426,United Kingdom,Office Supplies,2.73,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2013-3150546,United Kingdom,Technology,170.559,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-5931653,France,Furniture,19.782,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2013-26029,India,Office Supplies,122.22,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MX-2014-100419,Nicaragua,Office Supplies,16.92,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IN-2014-68463,India,Furniture,56.79,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+MA-2014-9930,Madagascar,Office Supplies,13.8,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-128867,United States,Office Supplies,13.3476,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+US-2011-105137,United States,Technology,-71.3958,2,  Sample item experience was poor.  ,sample item experience was poor.,negative,synthetic template based on profit; not observed reviews
+ID-2014-76009,Indonesia,Office Supplies,29.664,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+IR-2014-6580,Iran,Technology,14.31,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2011-131051,United States,Furniture,28.518,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+ES-2014-1356130,France,Technology,340.2,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews
+CA-2013-149965,United States,Furniture,23.6529,4,  Sample item experience was good.  ,sample item experience was good.,positive,synthetic template based on profit; not observed reviews

@@ -1,0 +1,6 @@
+{
+  "rows": 51281,
+  "csv_bytes": 1516586,
+  "parquet_bytes": 332761,
+  "hdfs_base": "hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_01"
+}

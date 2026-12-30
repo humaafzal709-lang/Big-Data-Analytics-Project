@@ -1,0 +1,5 @@
+v1
+{"path":"hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_01/stream/output/part-00000-88d1d1f3-f246-4433-87bf-b8a8dd7181e9-c000.snappy.parquet","size":2128,"isDir":false,"modificationTime":1798507924062,"blockReplication":1,"blockSize":134217728,"action":"add"}
+{"path":"hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_01/stream/output/part-00001-30dbf552-7a4a-4b37-b285-96e9e8e433a4-c000.snappy.parquet","size":2254,"isDir":false,"modificationTime":1798507924056,"blockReplication":1,"blockSize":134217728,"action":"add"}
+{"path":"hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_01/stream/output/part-00002-7029210c-2700-48a7-8ebf-3b0f034cf1c3-c000.snappy.parquet","size":2308,"isDir":false,"modificationTime":1798507924911,"blockReplication":1,"blockSize":134217728,"action":"add"}
+{"path":"hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_01/stream/output/part-00003-0ab0b3ef-a75b-4ea3-8984-e10ba0c2049e-c000.snappy.parquet","size":2316,"isDir":false,"modificationTime":1798507924911,"blockReplication":1,"blockSize":134217728,"action":"add"}

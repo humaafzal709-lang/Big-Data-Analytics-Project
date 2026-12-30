@@ -1,0 +1,12 @@
+// Create each measure separately in Power BI, using table name SalesData.
+Sales = SUM(SalesData[Sales])
+Units = SUM(SalesData[Quantity])
+Orders = DISTINCTCOUNT(SalesData[Order ID])
+Revenue = [Sales]
+Expenses = SUM(SalesData[expense_proxy])
+Profit = [Revenue] - [Expenses]
+Return rate = DIVIDE(SUM(SalesData[returned]), COUNTROWS(SalesData))
+// Calculated column
+Sales band = SWITCH(TRUE(), SalesData[Sales] >= 500, "High", SalesData[Sales] >= 100, "Medium", "Low")
+// Calculated table
+Year summary = SUMMARIZE(SalesData, SalesData[year], "Annual sales", SUM(SalesData[Sales]))

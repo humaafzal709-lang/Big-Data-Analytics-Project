@@ -1,0 +1,149 @@
+{
+  "udf_sample": [
+    {
+      "Category": "Technology",
+      "Sales": 2309.65,
+      "initial": "T",
+      "tag": "priority",
+      "band": "high",
+      "normalized": "technology"
+    },
+    {
+      "Category": "Furniture",
+      "Sales": 3709.395,
+      "initial": "F",
+      "tag": "priority",
+      "band": "high",
+      "normalized": "furniture"
+    },
+    {
+      "Category": "Technology",
+      "Sales": 5175.171,
+      "initial": "T",
+      "tag": "priority",
+      "band": "high",
+      "normalized": "technology"
+    },
+    {
+      "Category": "Technology",
+      "Sales": 2892.51,
+      "initial": "T",
+      "tag": "priority",
+      "band": "high",
+      "normalized": "technology"
+    },
+    {
+      "Category": "Technology",
+      "Sales": 2832.96,
+      "initial": "T",
+      "tag": "priority",
+      "band": "high",
+      "normalized": "technology"
+    },
+    {
+      "Category": "Technology",
+      "Sales": 2862.675,
+      "initial": "T",
+      "tag": "priority",
+      "band": "high",
+      "normalized": "technology"
+    },
+    {
+      "Category": "Furniture",
+      "Sales": 1822.08,
+      "initial": "F",
+      "tag": "priority",
+      "band": "high",
+      "normalized": "furniture"
+    },
+    {
+      "Category": "Furniture",
+      "Sales": 5244.84,
+      "initial": "F",
+      "tag": "priority",
+      "band": "high",
+      "normalized": "furniture"
+    },
+    {
+      "Category": "Office Supplies",
+      "Sales": 5083.96,
+      "initial": "O",
+      "tag": "priority",
+      "band": "high",
+      "normalized": "office supplies"
+    },
+    {
+      "Category": "Furniture",
+      "Sales": 4297.644,
+      "initial": "F",
+      "tag": "priority",
+      "band": "high",
+      "normalized": "furniture"
+    }
+  ],
+  "udf_seconds": 0.5972961320003378,
+  "builtin_seconds": 0.37891064999894297,
+  "timing_note": "single collect per method; includes Python transfer and warm-up",
+  "same_values": true,
+  "udf_plan": "== Parsed Logical Plan ==\n'Project [norm('Category)#831 AS normalized#832]\n+- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122, initial#256, tag#281, ... 2 more fields]\n   +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122, initial#256, tag#281, band(Sales#57)#306 AS band#307]\n      +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122, initial#256, tag(Sales#57)#280 AS tag#281]\n         +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122, initial(Category#31)#255 AS initial#256]\n            +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, to_date(Ship Date#19, Some(M/d/yyyy), Some(Asia/Karachi), false) AS ship_date#122]\n               +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, to_date(Order Date#18, Some(M/d/yyyy), Some(Asia/Karachi), false) AS order_date#100]\n                  +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, cast(Quantity#35 as double) AS Quantity#79, Profit#36]\n                     +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, cast(Sales#34 as double) AS Sales#57, Quantity#35, Profit#36]\n                        +- Relation [Order ID#17,Order Date#18,Ship Date#19,Ship Mode#20,Customer ID#21,Customer Name#22,Segment#23,City#24,State#25,Country#26,Postal Code#27,Market#28,Region#29,Product ID#30,Category#31,Sub-Category#32,Product Name#33,Sales#34,Quantity#35,Profit#36] csv\n\n== Analyzed Logical Plan ==\nnormalized: string\nProject [norm(Category#31)#831 AS normalized#832]\n+- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122, initial#256, tag#281, ... 2 more fields]\n   +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122, initial#256, tag#281, band(Sales#57)#306 AS band#307]\n      +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122, initial#256, tag(Sales#57)#280 AS tag#281]\n         +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122, initial(Category#31)#255 AS initial#256]\n            +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, to_date(Ship Date#19, Some(M/d/yyyy), Some(Asia/Karachi), false) AS ship_date#122]\n               +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, to_date(Order Date#18, Some(M/d/yyyy), Some(Asia/Karachi), false) AS order_date#100]\n                  +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, cast(Quantity#35 as double) AS Quantity#79, Profit#36]\n                     +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, cast(Sales#34 as double) AS Sales#57, Quantity#35, Profit#36]\n                        +- Relation [Order ID#17,Order Date#18,Ship Date#19,Ship Mode#20,Customer ID#21,Customer Name#22,Segment#23,City#24,State#25,Country#26,Postal Code#27,Market#28,Region#29,Product ID#30,Category#31,Sub-Category#32,Product Name#33,Sales#34,Quantity#35,Profit#36] csv\n\n== Optimized Logical Plan ==\nProject [pythonUDF0#2026 AS normalized#832]\n+- BatchEvalPython [norm(Category#31)#831], [pythonUDF0#2026]\n   +- Project [Category#31]\n      +- InMemoryRelation [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122], StorageLevel(disk, memory, deserialized, 1 replicas)\n            +- *(1) Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, cast(Sales#34 as double) AS Sales#57, cast(Quantity#35 as double) AS Quantity#79, Profit#36, cast(gettimestamp(Order Date#18, M/d/yyyy, TimestampType, Some(Asia/Karachi), false) as date) AS order_date#100, cast(gettimestamp(Ship Date#19, M/d/yyyy, TimestampType, Some(Asia/Karachi), false) as date) AS ship_date#122]\n               +- FileScan csv [Order ID#17,Order Date#18,Ship Date#19,Ship Mode#20,Customer ID#21,Customer Name#22,Segment#23,City#24,State#25,Country#26,Postal Code#27,Market#28,Region#29,Product ID#30,Category#31,Sub-Category#32,Product Name#33,Sales#34,Quantity#35,Profit#36] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[hdfs://localhost:9000/user/zil-e-huma/global_superstore.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<Order ID:string,Order Date:string,Ship Date:string,Ship Mode:string,Customer ID:string,Cus...\n\n== Physical Plan ==\nAdaptiveSparkPlan isFinalPlan=false\n+- Project [pythonUDF0#2026 AS normalized#832]\n   +- BatchEvalPython [norm(Category#31)#831], [pythonUDF0#2026]\n      +- InMemoryTableScan [Category#31]\n            +- InMemoryRelation [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122], StorageLevel(disk, memory, deserialized, 1 replicas)\n                  +- *(1) Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, cast(Sales#34 as double) AS Sales#57, cast(Quantity#35 as double) AS Quantity#79, Profit#36, cast(gettimestamp(Order Date#18, M/d/yyyy, TimestampType, Some(Asia/Karachi), false) as date) AS order_date#100, cast(gettimestamp(Ship Date#19, M/d/yyyy, TimestampType, Some(Asia/Karachi), false) as date) AS ship_date#122]\n                     +- FileScan csv [Order ID#17,Order Date#18,Ship Date#19,Ship Mode#20,Customer ID#21,Customer Name#22,Segment#23,City#24,State#25,Country#26,Postal Code#27,Market#28,Region#29,Product ID#30,Category#31,Sub-Category#32,Product Name#33,Sales#34,Quantity#35,Profit#36] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[hdfs://localhost:9000/user/zil-e-huma/global_superstore.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<Order ID:string,Order Date:string,Ship Date:string,Ship Mode:string,Customer ID:string,Cus...\n",
+  "builtin_plan": "== Parsed Logical Plan ==\n'Project [lower(regexp_replace(trim(coalesce('Category, ), None), \\s+,  , 1)) AS normalized#834]\n+- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, to_date(Ship Date#19, Some(M/d/yyyy), Some(Asia/Karachi), false) AS ship_date#122]\n   +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, to_date(Order Date#18, Some(M/d/yyyy), Some(Asia/Karachi), false) AS order_date#100]\n      +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, cast(Quantity#35 as double) AS Quantity#79, Profit#36]\n         +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, cast(Sales#34 as double) AS Sales#57, Quantity#35, Profit#36]\n            +- Relation [Order ID#17,Order Date#18,Ship Date#19,Ship Mode#20,Customer ID#21,Customer Name#22,Segment#23,City#24,State#25,Country#26,Postal Code#27,Market#28,Region#29,Product ID#30,Category#31,Sub-Category#32,Product Name#33,Sales#34,Quantity#35,Profit#36] csv\n\n== Analyzed Logical Plan ==\nnormalized: string\nProject [lower(regexp_replace(trim(coalesce(Category#31, ), None), \\s+,  , 1)) AS normalized#834]\n+- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, to_date(Ship Date#19, Some(M/d/yyyy), Some(Asia/Karachi), false) AS ship_date#122]\n   +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, to_date(Order Date#18, Some(M/d/yyyy), Some(Asia/Karachi), false) AS order_date#100]\n      +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, cast(Quantity#35 as double) AS Quantity#79, Profit#36]\n         +- Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, cast(Sales#34 as double) AS Sales#57, Quantity#35, Profit#36]\n            +- Relation [Order ID#17,Order Date#18,Ship Date#19,Ship Mode#20,Customer ID#21,Customer Name#22,Segment#23,City#24,State#25,Country#26,Postal Code#27,Market#28,Region#29,Product ID#30,Category#31,Sub-Category#32,Product Name#33,Sales#34,Quantity#35,Profit#36] csv\n\n== Optimized Logical Plan ==\nProject [lower(regexp_replace(trim(coalesce(Category#31, ), None), \\s+,  , 1)) AS normalized#834]\n+- InMemoryRelation [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122], StorageLevel(disk, memory, deserialized, 1 replicas)\n      +- *(1) Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, cast(Sales#34 as double) AS Sales#57, cast(Quantity#35 as double) AS Quantity#79, Profit#36, cast(gettimestamp(Order Date#18, M/d/yyyy, TimestampType, Some(Asia/Karachi), false) as date) AS order_date#100, cast(gettimestamp(Ship Date#19, M/d/yyyy, TimestampType, Some(Asia/Karachi), false) as date) AS ship_date#122]\n         +- FileScan csv [Order ID#17,Order Date#18,Ship Date#19,Ship Mode#20,Customer ID#21,Customer Name#22,Segment#23,City#24,State#25,Country#26,Postal Code#27,Market#28,Region#29,Product ID#30,Category#31,Sub-Category#32,Product Name#33,Sales#34,Quantity#35,Profit#36] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[hdfs://localhost:9000/user/zil-e-huma/global_superstore.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<Order ID:string,Order Date:string,Ship Date:string,Ship Mode:string,Customer ID:string,Cus...\n\n== Physical Plan ==\nAdaptiveSparkPlan isFinalPlan=false\n+- Project [lower(regexp_replace(trim(coalesce(Category#31, ), None), \\s+,  , 1)) AS normalized#834]\n   +- InMemoryTableScan [Category#31]\n         +- InMemoryRelation [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, Sales#57, Quantity#79, Profit#36, order_date#100, ship_date#122], StorageLevel(disk, memory, deserialized, 1 replicas)\n               +- *(1) Project [Order ID#17, Order Date#18, Ship Date#19, Ship Mode#20, Customer ID#21, Customer Name#22, Segment#23, City#24, State#25, Country#26, Postal Code#27, Market#28, Region#29, Product ID#30, Category#31, Sub-Category#32, Product Name#33, cast(Sales#34 as double) AS Sales#57, cast(Quantity#35 as double) AS Quantity#79, Profit#36, cast(gettimestamp(Order Date#18, M/d/yyyy, TimestampType, Some(Asia/Karachi), false) as date) AS order_date#100, cast(gettimestamp(Ship Date#19, M/d/yyyy, TimestampType, Some(Asia/Karachi), false) as date) AS ship_date#122]\n                  +- FileScan csv [Order ID#17,Order Date#18,Ship Date#19,Ship Mode#20,Customer ID#21,Customer Name#22,Segment#23,City#24,State#25,Country#26,Postal Code#27,Market#28,Region#29,Product ID#30,Category#31,Sub-Category#32,Product Name#33,Sales#34,Quantity#35,Profit#36] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[hdfs://localhost:9000/user/zil-e-huma/global_superstore.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<Order ID:string,Order Date:string,Ship Date:string,Ship Mode:string,Customer ID:string,Cus...\n",
+  "sql_pivot": [
+    {
+      "year": 2011,
+      "furniture": 756192.3839999993,
+      "technology": 827652.0613400013,
+      "office_supplies": 675606.4502000001
+    },
+    {
+      "year": 2012,
+      "furniture": 858902.5581000008,
+      "technology": 1023441.5092999967,
+      "office_supplies": 795094.6269999974
+    },
+    {
+      "year": 2013,
+      "furniture": 1117723.5534000015,
+      "technology": 1277305.254079994,
+      "office_supplies": 1010717.6419000009
+    },
+    {
+      "year": 2014,
+      "furniture": 1378055.6907999977,
+      "technology": 1616158.6733599887,
+      "office_supplies": 1305651.5063999954
+    }
+  ],
+  "standalone_missing_prerequisite_error": "NameError: name 'orders_udf' is not defined",
+  "fixed_sample": [
+    {
+      "Sales": 2309.65,
+      "Price Category": "high",
+      "DiscountedPrice": 2078.69,
+      "BonusPoints": 24
+    },
+    {
+      "Sales": 3709.395,
+      "Price Category": "high",
+      "DiscountedPrice": 3338.46,
+      "BonusPoints": 38
+    },
+    {
+      "Sales": 5175.171,
+      "Price Category": "high",
+      "DiscountedPrice": 4657.65,
+      "BonusPoints": 52
+    },
+    {
+      "Sales": 2892.51,
+      "Price Category": "high",
+      "DiscountedPrice": 2603.26,
+      "BonusPoints": 29
+    },
+    {
+      "Sales": 2832.96,
+      "Price Category": "high",
+      "DiscountedPrice": 2549.66,
+      "BonusPoints": 29
+    }
+  ]
+}

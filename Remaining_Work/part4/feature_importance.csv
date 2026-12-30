@@ -1,0 +1,51 @@
+feature,importance
+cat__Region_EMEA,0.1629063669223068
+cat__Market_EMEA,0.1627718719342091
+cat__Market_Africa,0.15629782868822045
+cat__Region_West,0.10789093733760564
+cat__Region_Africa,0.1020674814857136
+cat__Region_North Asia,0.08173442455141725
+cat__Region_North,0.061527589715133314
+num__Quantity,0.03375505878630733
+cat__Market_LATAM,0.019128716998450805
+cat__Market_US,0.017399922095060413
+num__month_num,0.00972158649992724
+cat__Region_South,0.00799383406330028
+cat__Region_Central,0.00743037386135667
+cat__Region_Oceania,0.007373232671041934
+cat__Region_Canada,0.006686444570379397
+cat__Market_EU,0.0059928734518172174
+cat__Market_Canada,0.005130584678060711
+cat__Market_APAC,0.004643849632696883
+cat__Region_Caribbean,0.003837795289842803
+num__year,0.0037129259917694298
+cat__Ship Mode_Standard Class,0.0032237776922329087
+cat__Region_East,0.0031212487972445964
+cat__Segment_Home Office,0.0017633373662766386
+cat__Category_Furniture,0.0017572997089338226
+cat__Region_Central Asia,0.0016545326673036256
+cat__Segment_Consumer,0.0015669022100115518
+cat__Ship Mode_First Class,0.0015449717002405019
+cat__Sub-Category_Binders,0.0013335740295592994
+cat__Region_Southeast Asia,0.00131442588440168
+cat__Sub-Category_Art,0.0012279891757691831
+cat__Ship Mode_Same Day,0.0011880496056309912
+cat__Ship Mode_Second Class,0.001172881794085747
+cat__Category_Office Supplies,0.001106431013795429
+cat__Segment_Corporate,0.0010731682747612658
+cat__Sub-Category_Storage,0.0009717823177157371
+cat__Sub-Category_Tables,0.0007944771291169982
+cat__Sub-Category_Accessories,0.0007285528821527789
+cat__Sub-Category_Fasteners,0.0006593932587007416
+cat__Sub-Category_Bookcases,0.0006208082641541436
+cat__Sub-Category_Appliances,0.0006057431530598821
+cat__Sub-Category_Machines,0.0005562794630323118
+cat__Sub-Category_Labels,0.0005504135795099007
+cat__Sub-Category_Envelopes,0.0005493886671285172
+cat__Sub-Category_Chairs,0.0005476995139905952
+cat__Sub-Category_Phones,0.0005258646320182276
+cat__Sub-Category_Copiers,0.000454246596411075
+cat__Sub-Category_Paper,0.00038469342623132007
+cat__Category_Technology,0.0003600978176201451
+cat__Sub-Category_Supplies,0.00034351337347159506
+cat__Sub-Category_Furnishings,0.0002947567808214835

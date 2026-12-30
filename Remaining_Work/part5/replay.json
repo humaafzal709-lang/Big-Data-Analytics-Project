@@ -1,0 +1,8 @@
+{
+  "processed_files_after_each_replay": [
+    20,
+    20
+  ],
+  "aggregate_rows": 3673,
+  "note": "local replay, no Spark watermark or HDFS checkpoint"
+}

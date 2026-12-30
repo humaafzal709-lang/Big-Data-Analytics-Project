@@ -1,0 +1,2 @@
+v1
+{"path":"hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_01/stream/output/part-00000-ad6a1e0f-b207-4465-a7de-0a79979d5e38-c000.snappy.parquet","size":707,"isDir":false,"modificationTime":1798507942990,"blockReplication":1,"blockSize":134217728,"action":"add"}

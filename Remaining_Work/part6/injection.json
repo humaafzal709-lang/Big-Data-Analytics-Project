@@ -1,0 +1,8 @@
+{
+  "injected": 30,
+  "seed": 7,
+  "sales_negative": 10,
+  "quantity_zero": 10,
+  "category_missing": 10,
+  "note": "compare baseline and injected rule counts"
+}

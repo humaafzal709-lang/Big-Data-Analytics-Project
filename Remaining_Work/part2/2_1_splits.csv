@@ -1,0 +1,6 @@
+Category,Sub-Category,City,State,Country,type_combined,location_combined,dummy_email,type_category,type_subcategory,email_user,email_domain,email_prefix,email_number,loc_city,loc_state,loc_country
+Technology,Accessories,New York City,New York,United States,Technology**Accessories,New York City**New York**United States,customer-0@example.invalid,Technology,Accessories,customer-0,example.invalid,customer,0,New York City,New York,United States
+Furniture,Chairs,Wollongong,New South Wales,Australia,Furniture**Chairs,Wollongong**New South Wales**Australia,customer-1@example.invalid,Furniture,Chairs,customer-1,example.invalid,customer,1,Wollongong,New South Wales,Australia
+Technology,Phones,Brisbane,Queensland,Australia,Technology**Phones,Brisbane**Queensland**Australia,customer-2@example.invalid,Technology,Phones,customer-2,example.invalid,customer,2,Brisbane,Queensland,Australia
+Technology,Phones,Berlin,Berlin,Germany,Technology**Phones,Berlin**Berlin**Germany,customer-3@example.invalid,Technology,Phones,customer-3,example.invalid,customer,3,Berlin,Berlin,Germany
+Technology,Copiers,Dakar,Dakar,Senegal,Technology**Copiers,Dakar**Dakar**Senegal,customer-4@example.invalid,Technology,Copiers,customer-4,example.invalid,customer,4,Dakar,Dakar,Senegal

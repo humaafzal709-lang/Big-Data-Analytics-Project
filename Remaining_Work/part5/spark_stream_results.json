@@ -1,0 +1,166 @@
+{
+  "rows_before_last_file": 3538,
+  "rows_after_last_file": 3638,
+  "rows_after_restart": 3638,
+  "prediction_rows": 51281,
+  "note": "30-day windows, 7-day watermark. Final windows wait for later event time.",
+  "first_progress": {
+    "id": "725037a7-a4ac-4dec-9c19-dcf640b6ad0f",
+    "runId": "7ed0c7b8-e077-4dc5-841c-7b20fb534635",
+    "name": null,
+    "timestamp": "2026-12-29T01:58:46.910Z",
+    "batchId": 19,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0,
+    "durationMs": {
+      "addBatch": 2204,
+      "commitOffsets": 435,
+      "getBatch": 1,
+      "latestOffset": 0,
+      "queryPlanning": 39,
+      "triggerExecution": 2701,
+      "walCommit": 17
+    },
+    "eventTime": {
+      "watermark": "2014-11-18T00:00:00.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 83,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 8,
+        "numRowsRemoved": 85,
+        "allRemovalsTimeMs": 47,
+        "commitTimeMs": 1323,
+        "memoryUsedBytes": 48328,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 152,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 21664
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "FileStreamSource[hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_final/stream/incoming]",
+        "startOffset": {
+          "logOffset": 18
+        },
+        "endOffset": {
+          "logOffset": 18
+        },
+        "latestOffset": null,
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0
+      }
+    ],
+    "sink": {
+      "description": "FileSink[hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_final/stream/output]",
+      "numOutputRows": -1
+    }
+  },
+  "second_progress": {
+    "id": "725037a7-a4ac-4dec-9c19-dcf640b6ad0f",
+    "runId": "ce280220-d428-4ad8-a7c6-f3b1d38329f3",
+    "name": null,
+    "timestamp": "2026-12-29T01:58:55.113Z",
+    "batchId": 21,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0,
+    "durationMs": {
+      "addBatch": 2304,
+      "commitOffsets": 16,
+      "getBatch": 1,
+      "latestOffset": 0,
+      "queryPlanning": 20,
+      "triggerExecution": 2359,
+      "walCommit": 16
+    },
+    "eventTime": {
+      "watermark": "2014-12-24T00:00:00.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 97,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 5,
+        "numRowsRemoved": 100,
+        "allRemovalsTimeMs": 38,
+        "commitTimeMs": 1660,
+        "memoryUsedBytes": 52832,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 12,
+          "loadedMapCacheMissCount": 4,
+          "stateOnCurrentVersionSizeBytes": 25280
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "FileStreamSource[hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_final/stream/incoming]",
+        "startOffset": {
+          "logOffset": 19
+        },
+        "endOffset": {
+          "logOffset": 19
+        },
+        "latestOffset": null,
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0
+      }
+    ],
+    "sink": {
+      "description": "FileSink[hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_final/stream/output]",
+      "numOutputRows": -1
+    }
+  },
+  "restart_progress": {
+    "id": "725037a7-a4ac-4dec-9c19-dcf640b6ad0f",
+    "runId": "b07578de-b62e-4c0a-b427-d00b9076b924",
+    "name": null,
+    "timestamp": "2026-12-29T01:58:58.221Z",
+    "batchId": 22,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0,
+    "durationMs": {
+      "latestOffset": 0,
+      "triggerExecution": 31
+    },
+    "eventTime": {
+      "watermark": "2014-12-24T00:00:00.000Z"
+    },
+    "stateOperators": [],
+    "sources": [
+      {
+        "description": "FileStreamSource[hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_final/stream/incoming]",
+        "startOffset": {
+          "logOffset": 19
+        },
+        "endOffset": {
+          "logOffset": 19
+        },
+        "latestOffset": null,
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0
+      }
+    ],
+    "sink": {
+      "description": "FileSink[hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_final/stream/output]",
+      "numOutputRows": -1
+    }
+  }
+}

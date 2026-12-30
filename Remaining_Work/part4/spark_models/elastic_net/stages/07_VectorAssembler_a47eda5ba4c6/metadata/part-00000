@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1798507769051,"sparkVersion":"3.5.7","uid":"VectorAssembler_a47eda5ba4c6","paramMap":{"inputCols":["enc0","enc1","enc2","enc3","enc4","enc5","Quantity","year","month_num"],"outputCol":"unscaled"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_a47eda5ba4c6__output"}}

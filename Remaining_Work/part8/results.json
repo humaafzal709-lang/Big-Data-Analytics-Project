@@ -1,0 +1,14 @@
+{
+  "raw_rows": 51290,
+  "deduplicated_rows": 51281,
+  "returned_order_ids": 1172,
+  "returned_lines": 3050,
+  "sales": 12641024.34188,
+  "profit": 1467298.3340799997,
+  "years": [
+    2011,
+    2012,
+    2013,
+    2014
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "method": "Exact record comparison using order date, city, category, quantity, and sales. Unicode accents were normalized for the comparison.",
+  "candidate_dataset": "candidate_global_superstore.csv",
+  "candidate_rows": 51290,
+  "2012_google_sheets_export": {
+    "rows": 500,
+    "exact_matches": 479,
+    "unmatched": 21
+  },
+  "2013_google_sheets_export": {
+    "rows": 500,
+    "exact_matches": 483,
+    "unmatched": 17
+  },
+  "handling": "Keep these annual Google Sheets exports separate from the full-dataset analysis unless the unmatched rows are reviewed and reconciled."
+}

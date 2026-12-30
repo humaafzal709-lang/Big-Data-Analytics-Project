@@ -1,0 +1,39 @@
+{
+  "train_rows": 40969,
+  "test_rows": 10312,
+  "linear": {
+    "rmse": 430.22987602375434,
+    "mae": 197.49666201039832,
+    "r2": 0.3050270078934133
+  },
+  "elastic_net": {
+    "rmse": 430.25554661667604,
+    "mae": 196.91286652763554,
+    "r2": 0.30494407129598844
+  },
+  "cv_rmse": [
+    394.4864982031567,
+    394.4784552084329
+  ],
+  "logistic": {
+    "train": {
+      "accuracy": 0.9398325563230735,
+      "positive_f1": 0.0
+    },
+    "test": {
+      "accuracy": 0.9432699767261443,
+      "positive_f1": 0.0
+    }
+  },
+  "forest": {
+    "train": {
+      "accuracy": 0.9398325563230735,
+      "positive_f1": 0.0
+    },
+    "test": {
+      "accuracy": 0.9432699767261443,
+      "positive_f1": 0.0
+    }
+  },
+  "split": "Order ID hash, 80/20; five CV folds grouped by Order ID"
+}

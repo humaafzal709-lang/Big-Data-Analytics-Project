@@ -1,0 +1,66 @@
+{
+  "mode": "update",
+  "batches_reported": 21,
+  "last_progress": {
+    "id": "a8a555a1-568f-4ae2-b95e-0271f5f22b87",
+    "runId": "692646bc-abab-4be7-a229-ec5afbb4e05d",
+    "name": null,
+    "timestamp": "2026-12-29T01:42:07.132Z",
+    "batchId": 20,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0,
+    "durationMs": {
+      "addBatch": 1061,
+      "commitOffsets": 594,
+      "getBatch": 0,
+      "latestOffset": 0,
+      "queryPlanning": 18,
+      "triggerExecution": 2178,
+      "walCommit": 499
+    },
+    "eventTime": {
+      "watermark": "2014-12-23T19:00:00.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 97,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 26,
+        "numRowsRemoved": 99,
+        "allRemovalsTimeMs": 24,
+        "commitTimeMs": 1689,
+        "memoryUsedBytes": 54408,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 160,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 25280
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "FileStreamSource[hdfs://localhost:9000/user/zil-e-huma/analytics_local_run_01/stream/incoming]",
+        "startOffset": {
+          "logOffset": 19
+        },
+        "endOffset": {
+          "logOffset": 19
+        },
+        "latestOffset": null,
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0
+      }
+    ],
+    "sink": {
+      "description": "ForeachBatchSink",
+      "numOutputRows": -1
+    }
+  },
+  "note": "Each batch contains changed windows. Do not sum batch snapshots as final totals."
+}

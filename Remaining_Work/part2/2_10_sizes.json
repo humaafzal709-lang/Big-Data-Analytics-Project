@@ -1,0 +1,5 @@
+{
+  "csv_bytes": 245326,
+  "parquet_bytes": 103139,
+  "scope": "local filesystem, 1000 rows"
+}

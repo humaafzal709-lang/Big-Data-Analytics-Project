@@ -1,0 +1,8 @@
+{
+  "source_rows": 51281,
+  "rows_after_two_loads": 51281,
+  "changed_quantity_verified": true,
+  "product_rows": 10292,
+  "customer_rows": 1590,
+  "scope": "SQLite local replacement load; no BigQuery jobs"
+}

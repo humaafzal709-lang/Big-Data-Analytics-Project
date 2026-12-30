@@ -1,0 +1,33 @@
+{
+  "baseline": {
+    "missing_order_id": 0,
+    "missing_category": 0,
+    "missing_sales": 0,
+    "nonpositive_sales": 0,
+    "invalid_quantity": 0,
+    "fractional_quantity": 0,
+    "invalid_order_date": 0,
+    "invalid_ship_date": 0,
+    "ship_before_order": 0,
+    "outside_expected_years": 0,
+    "missing_country": 0,
+    "empty_product": 0
+  },
+  "injected": {
+    "missing_order_id": 0,
+    "missing_category": 10,
+    "missing_sales": 0,
+    "nonpositive_sales": 10,
+    "invalid_quantity": 10,
+    "fractional_quantity": 0,
+    "invalid_order_date": 0,
+    "invalid_ship_date": 0,
+    "ship_before_order": 0,
+    "outside_expected_years": 0,
+    "missing_country": 0,
+    "empty_product": 0
+  },
+  "seed": 7,
+  "injected_rows": 30,
+  "duplicate_rows": 9
+}

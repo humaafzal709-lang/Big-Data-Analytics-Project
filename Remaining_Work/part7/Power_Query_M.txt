@@ -1,0 +1,8 @@
+// Replace the path with your local bi_sales.csv path. Name the query SalesData.
+let
+    Source = Csv.Document(File.Contents("C:\\Users\\lambd\\Downloads\\Data_analytics_huma\\Remaining_Work\\part7\\bi_sales.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    Types = Table.TransformColumnTypes(Headers,{{"date", type date},{"year",Int64.Type},{"Quantity",Int64.Type},{"Sales",type number},{"Profit",type number},{"expense_proxy",type number},{"returned",Int64.Type}}),
+    Indexed = Table.AddIndexColumn(Types,"Row index",1,1,Int64.Type)
+in
+    Indexed

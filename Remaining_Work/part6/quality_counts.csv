@@ -1,0 +1,14 @@
+rule,violations
+missing_order_id,0
+missing_category,0
+missing_sales,0
+nonpositive_sales,0
+invalid_quantity,0
+fractional_quantity,0
+duplicate_row,9
+invalid_order_date,0
+invalid_ship_date,0
+ship_before_order,0
+outside_expected_years,0
+missing_country,0
+empty_product,0
