@@ -6,3 +6,4 @@
 *.sqlite binary
 *.joblib binary
 *.sh text eol=lf
+*.pbix binary

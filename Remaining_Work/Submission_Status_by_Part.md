@@ -10,7 +10,7 @@ This index describes files currently in the working bundle. “Technical draft p
 | 4 | Spark regression/classification pipelines, metrics, CV outputs, saved models, predictions and feature importance. | Gradio apps and invalid-input demonstrations, personal pipeline drawing, instructor prediction and leakage/feature-removal challenge, original screenshots and signed stage review. |
 | 5 | Twenty local batches, HDFS append-mode output, checkpoint restart evidence and a separate update-mode result. | Update and append comparison on the same complete input, live new-batch demo, changed-window/new-checkpoint challenge, original screenshots and signed stage review. |
 | 6 | Spark quality checks with seeded errors, group summaries and privacy/access plan. | HDFS permission refusal as `guest`, original before/after evidence with salt hidden, instructor’s new-rule challenge, screenshots and signed stage review. |
-| 7 | BI CSV/Excel/JSON extracts, prepared 2012/2013 workbook, local HTML dashboard, DAX and Power Query starters. | Power BI Desktop PBIX with the required sources/views/visuals, MySQL import, live published-sheet refresh, public API snapshots and sentiment dashboard, screenshots and signed stage review. |
+| 7 | Saved two-page Power BI report in submission/Superstore.pbix, BI CSV/Excel/JSON extracts, prepared 2012/2013 workbook, local HTML dashboard, DAX and Power Query starters. | Additional required sources and visuals, MySQL import, live published-sheet refresh, public API snapshots and sentiment dashboard, screenshots and signed stage review. |
 | 8 | Working report, poster and presentation. | Chapters rewritten in your own words after reviews, dated hand-drawn architecture, printed poster, live presentation, repository history, final change request and viva. |
 
 ## Source workbook reconciliation
@@ -20,3 +20,4 @@ The two supplied Sheets exports each have one `record` column and 500 data rows.
 ## Final status
 
 The files are a packaged technical working set, not a completed course submission. The project brief requires each student to perform and document the live/account-specific steps, keep original evidence, obtain sequential stage reviews, and complete the live challenges and viva. Do not submit the working drafts as if those requirements were met.
+

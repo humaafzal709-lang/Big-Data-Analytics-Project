@@ -36,4 +36,5 @@ flowchart LR
 
 ## Evidence and scope
 
-The screenshot index identifies the Part 1 images as copies supplied through chat. Original full-screen evidence for all stages remains unverified. The BigQuery file contains proposed queries and has no recorded cloud execution. The dashboard folder contains an HTML dashboard and materials for Power BI. A saved PBIX is outstanding. The architecture diagram above documents the software workflow digitally. The [part-by-part record](Remaining_Work/Submission_Status_by_Part.md) describes the remaining demonstrations and course evidence.
+The screenshot index identifies the Part 1 images as copies supplied through chat. Original full-screen evidence for all stages remains unverified. The BigQuery file contains proposed queries and has no recorded cloud execution. The dashboard folder contains an HTML dashboard and materials for Power BI. The [Power BI Desktop report](submission/Superstore.pbix) contains eight charts across the Sales and profitability and Orders and returns pages. It includes the imported CSV data. For refresh on another computer, point the source to Remaining_Work/part7/bi_sales.csv. The architecture diagram above documents the software workflow digitally. The [part-by-part record](Remaining_Work/Submission_Status_by_Part.md) describes the remaining demonstrations and course evidence.
+
