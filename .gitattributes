@@ -1,0 +1,8 @@
+*.pdf binary
+*.png binary
+*.xlsx binary
+*.pptx binary
+*.parquet binary
+*.sqlite binary
+*.joblib binary
+*.sh text eol=lf
